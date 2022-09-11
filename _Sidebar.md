@@ -1,5 +1,5 @@
 ## Home
 
 ## Current Features
-- **Minigames**
+[- **Minigames**](https://github.com/HeDeAnTheonlyone/dd_datapack_fork_HeDeAn/wiki/Minigames)
 - **Cosmetics**
