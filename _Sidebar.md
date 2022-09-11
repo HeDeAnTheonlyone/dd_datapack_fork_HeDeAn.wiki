@@ -8,4 +8,10 @@
 
 ## Dev Info
 
+- CodeLib
+- Scoreboards
+
 ## Creating new stuff
+
+- Minigames
+- Cosmetics
