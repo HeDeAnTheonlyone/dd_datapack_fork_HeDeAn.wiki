@@ -1,4 +1,6 @@
-# This page shows and explains all free to use scoreboards
+# This page shows and explains all free-to-use scoreboards
+
+At the moment there are 5 different scoreboards that can be freely used(as long as it makes sense to use them). If you create a new one please write an explanation for it in this list.
 
 ##
 
