@@ -1,0 +1,1 @@
+# This page shows and explains all free to use scoreboards
