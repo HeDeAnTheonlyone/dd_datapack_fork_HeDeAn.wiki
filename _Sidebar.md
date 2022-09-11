@@ -2,4 +2,4 @@
 
 ## Current Features
 - [**Minigames**](https://github.com/HeDeAnTheonlyone/dd_datapack_fork_HeDeAn/wiki/Minigames)
-- **Cosmetics**
+- [**Cosmetics**](https://github.com/HeDeAnTheonlyone/dd_datapack_fork_HeDeAn/wiki/Cosmetics)
