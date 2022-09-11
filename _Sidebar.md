@@ -6,7 +6,7 @@
 
 ***
 
-## Dev Info and manual on how to create new stuff
+## Dev info and manual on how to create new stuff
 
 - [**CodeLib**](https://github.com/HeDeAnTheonlyone/dd_datapack_fork_HeDeAn/wiki/CodeLib)
 - [**Scoreboards**](https://github.com/HeDeAnTheonlyone/dd_datapack_fork_HeDeAn/wiki/Scoreboards)
