@@ -1,5 +1,5 @@
 # Home
 
 # Current Features
-### - Minigames
-### - Cosmetics
+- ###Minigames
+- ###Cosmetics
