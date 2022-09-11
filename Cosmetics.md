@@ -25,19 +25,52 @@
 <img src="" width="300">
 
 - Electric Shock
+<img src="" width="300">
+
 - Emerald
+<img src="" width="300">
+
 - Ender Spark
+<img src="" width="300">
+
 - Firework
+<img src="" width="300">
+
 - Flame Ring Animated
+<img src="" width="300">
+
 - Flaming Tornado
+<img src="" width="300">
+
 - Freezing
+<img src="" width="300">
+
 - Garden
+<img src="" width="300">
+
 - Hearts
+<img src="" width="300">
+
 - Magic
+<img src="" width="300">
+
 - Note
+<img src="" width="300">
+
 - Portal
+<img src="" width="300">
+
 - Rainbow Force
+<img src="" width="300">
+
 - Raincloud
+<img src="" width="300">
+
 - Rich Rain
+<img src="" width="300">
+
 - Sculk Charge
+<img src="" width="300">
+
 - Wet
+<img src="" width="300">
