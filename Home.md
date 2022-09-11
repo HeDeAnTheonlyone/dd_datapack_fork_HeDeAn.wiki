@@ -11,13 +11,10 @@ Here you can get information about all the current features and how to create ne
 
 ***
 
-### Dev info and 
+### Dev info and manual on how to create new stuff
 
 - [CodeLib](https://github.com/HeDeAnTheonlyone/dd_datapack_fork_HeDeAn/wiki/CodeLib)
 - [Scoreboards](https://github.com/HeDeAnTheonlyone/dd_datapack_fork_HeDeAn/wiki/Scoreboards)
-
-### Creating new stuff
-
 - Minigames
 - Cosmetics
 
