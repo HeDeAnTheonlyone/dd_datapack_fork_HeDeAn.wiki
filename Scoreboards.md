@@ -10,7 +10,7 @@
 
 ##
 
-`timer<number>` is a timer, If you need a timer more just add one in "main:load.mcfunction". Please keep the timer name format the same: the word timer with a number directly attached
+`timer<number>` is a timer. If you need a timer more just add one in "main:load.mcfunction". Please keep the timer name format the same: the word timer with a number directly attached
 
 ##
 
