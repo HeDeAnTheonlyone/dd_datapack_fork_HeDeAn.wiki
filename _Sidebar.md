@@ -8,7 +8,7 @@
 
 ## Dev Info
 
-- CodeLib
+- [**CodeLib**](https://github.com/HeDeAnTheonlyone/dd_datapack_fork_HeDeAn/wiki/CodeLib)
 - Scoreboards
 
 ## Creating new stuff
