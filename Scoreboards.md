@@ -12,11 +12,11 @@ If you create a new one please write an explanation for it in this list.
 
 ##
 
-`c.id` is the id of the _cosmetic entity_ (aec, ridden by armor stand), the ce automatically gets the same id assigned the player that spawned it had too
+`c.id` is the id of a cosmetic entity (aec, ridden by armor stand). The ce automatically gets the same id assigned to it, as the player that spawns it.
 
 ##
 
-`c.cosmetics` can be used for everything that doesn't require to be assigned to specific entities (ex. countdowns) and can use `fakeplayers`, currently only used by `%rotation`
+`c.cosmetics` can be used for everything that doesn't require to be assigned to specific entities (ex. countdowns) and can use `fake players`, currently only used by `%rotation`
 
 ## Scoreboards that shouldn't be touched unless you know what you are doing
 
