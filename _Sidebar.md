@@ -1,4 +1,4 @@
-## [Home](https://github.com/HeDeAnTheonlyone/dd_datapack_fork_HeDeAn/wiki)
+# [Home](https://github.com/HeDeAnTheonlyone/dd_datapack_fork_HeDeAn/wiki)
 
 ## Current Features
 - [**Minigames**](https://github.com/HeDeAnTheonlyone/dd_datapack_fork_HeDeAn/wiki/Minigames)
